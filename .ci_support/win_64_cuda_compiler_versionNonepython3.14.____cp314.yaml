@@ -1,5 +1,7 @@
 c_compiler:
-- vs2022
+- vs
+c_compiler_version:
+- '2022'
 c_stdlib:
 - vs
 channel_sources:
@@ -11,7 +13,9 @@ cuda_compiler:
 cuda_compiler_version:
 - None
 cxx_compiler:
-- vs2022
+- vs
+cxx_compiler_version:
+- '2022'
 giflib:
 - '6'
 libcudnn_dev:
@@ -21,7 +25,7 @@ libjpeg_turbo:
 libpng:
 - '1.6'
 libtorch:
-- '2.14'
+- '2.15'
 libwebp:
 - '1'
 numpy:
@@ -33,6 +37,6 @@ pin_run_as_build:
 python:
 - 3.14.* *_cp314
 pytorch:
-- '2.14'
+- '2.15'
 target_platform:
 - win-64
