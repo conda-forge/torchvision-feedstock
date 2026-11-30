@@ -150,8 +150,7 @@ outputs:
             - scipy
             - pytest-mock
             - pytest-socket
-            - if: match(python, "<3.15")
-              then: pycocotools
+            - pycocotools
         script:
           interpreter: python
           content:
