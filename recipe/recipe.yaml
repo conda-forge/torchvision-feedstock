@@ -160,6 +160,7 @@ outputs:
             # skip test_url_is_accessible instead of hitting 20+ servers per run, since
             # each server might be occasionally unresponsive and end up failing our CI
             - 'tests_to_skip += " or test_url_is_accessible"'
+            - 'tests_to_skip += " or test_download_url_dispatch_download_from_google_drive"'
             # test_decode_gif[*-earth] downloads earth.gif from wikipedia at test
             # time; wikimedia blocks the default requests User-Agent and returns a
             # non-gif body, so the decoder raises "DGifOpenFileName() failed - 103".
