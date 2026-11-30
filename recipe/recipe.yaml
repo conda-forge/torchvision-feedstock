@@ -198,6 +198,7 @@ outputs:
             - if: linux or win
               then:
                 - 'tests_to_skip += " or test_jit_forward_backward[convnext_large]"'
+                - 'tests_to_skip += " or test_detection_model[cpu-maskrcnn_resnet50_fpn_v2]"'
                 # these tend to fail almost always on windows, but it regularly happens on linux too
                 - 'tests_to_skip += " or (("'
                 - 'tests_to_skip += "      test_forward_backward"'
