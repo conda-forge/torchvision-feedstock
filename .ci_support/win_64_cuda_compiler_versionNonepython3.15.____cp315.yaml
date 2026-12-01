@@ -1,0 +1,42 @@
+c_compiler:
+- vs
+c_compiler_version:
+- '2022'
+c_stdlib:
+- vs
+channel_sources:
+- conda-forge
+channel_targets:
+- conda-forge main
+cuda_compiler:
+- cuda-nvcc
+cuda_compiler_version:
+- None
+cxx_compiler:
+- vs
+cxx_compiler_version:
+- '2022'
+giflib:
+- '6'
+libcudnn_dev:
+- '9'
+libjpeg_turbo:
+- '3'
+libpng:
+- '1.6'
+libtorch:
+- '2.15'
+libwebp:
+- '1'
+numpy:
+- '2'
+pin_run_as_build:
+  python:
+    min_pin: x.x
+    max_pin: x.x
+python:
+- 3.15.* *_cp315
+pytorch:
+- '2.15'
+target_platform:
+- win-64

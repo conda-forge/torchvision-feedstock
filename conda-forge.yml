@@ -7,26 +7,26 @@ conda_forge_output_validation: true
 github:
   branch_name: main
   tooling_branch_name: main
-test: native_and_emulated
-workflow_settings:
-  build_workspace_dir:
-    - os: win
-      provider: azure
-      value: C:\\bld\\
-  free_disk_space:
-    - provider: azure
-      value: quick
-    - os: osx
-      provider: github_actions
-      value: quick
-  pagefile_size:
-    - os: linux
-      provider: azure
-      value: 10
-    - os: win
-      provider: azure
-      value: 16
 provider:
   linux_aarch64: default
   osx_64: github_actions
   osx_arm64: github_actions
+test: native_and_emulated
+workflow_settings:
+  build_workspace_dir:
+  - os: win
+    provider: azure
+    value: C:\\bld\\
+  free_disk_space:
+  - provider: azure
+    value: quick
+  - os: osx
+    provider: github_actions
+    value: quick
+  pagefile_size:
+  - os: linux
+    provider: azure
+    value: 10
+  - os: win
+    provider: azure
+    value: 16
