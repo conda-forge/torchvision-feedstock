@@ -145,12 +145,13 @@ outputs:
           run:
             - pytest
             - requests
-            - av
             - expecttest
             - scipy
             - pytest-mock
             - pytest-socket
-            - pycocotools
+            # not available on linux-riscv64 yet; unused by the modules tested in emulation
+            - if: host_platform != "linux-riscv64"
+              then: pycocotools
         script:
           interpreter: python
           content:
